@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyVersion>7.0.5</AssemblyVersion>
+    <Version>7.0.5</Version>
+    <InformationalVersion>7.0.5</InformationalVersion>
+    <TargetFramework>net10.0</TargetFramework>
+    <Authors>Paul Seal</Authors>
+    <ContentTargetFolders>.</ContentTargetFolders>
+    <Product>WhiscodeUmbraco.Core</Product>
+    <PackageId>WhiscodeUmbraco.Core</PackageId>
+    <Title>WhiscodeUmbraco.Core</Title>
+    <Description>Core Library for the WhiscodeUmbraco Starter Kit for Umbraco</Description>
+    <PackageTags>umbraco plugin package starter kit WhiscodeUmbraco core library</PackageTags>
+    <PackageProjectUrl>https://github.com/prjseal/WhiscodeUmbraco</PackageProjectUrl>
+    <PackageIcon>logo.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/prjseal/WhiscodeUmbraco</RepositoryUrl>
+    <RepositoryType>Git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Umbraco.Cms.Web.Website" Version="17.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../images/logo.png" Pack="true" PackPath="\" />
+    <None Include="../../README.md" Pack="true" PackPath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="TagHelpers\" />
+  </ItemGroup>
+</Project>
